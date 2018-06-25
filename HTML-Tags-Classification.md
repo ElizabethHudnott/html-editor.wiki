@@ -1,11 +1,11 @@
 # Insert...
 ## Headings
-- [ ] Chapter Heading `<h1>`
 - [ ] Heading `<h2>`
 - [ ] Subheading `<h3>`
 - [ ] Sub-Subheading `<h4>`
 - [ ] Paragraph Heading `<h5>`
 - [ ] Subparagraph Heading `<h6>`
+- [ ] Chapter Heading `<h1>`
 
 ## Paragraphs
 - [ ] Paragraph `<p>`
