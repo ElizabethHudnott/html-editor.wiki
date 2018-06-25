@@ -18,7 +18,6 @@
 ## Text
 - [ ] Hyperlink Anchor `<a>`
 - [ ] Abbreviation `<abbr>`
-- [ ] Publication Title (Citation) `<cite>`
 
 ## Lists
 - [ ] Bullet Points (Unordered List) `<ul>`, `<li>`
@@ -26,7 +25,7 @@
 - [ ] Glossary (Description List)	`<dl>`, `<dt>`, `<dd>`
 
 ## Tables
-- [ ] `<table>`, `<tr>`, `<th>`, `<td>`, `<thead>`, `<tbody>`, `<tfoot>`, `<figure>`, `<figcaption>`
+- [ ] `<table>`, `<tr>`, `<th>`, `<td>`, `<caption>`, `<thead>`, `<tbody>`, `<tfoot>`
 
 ## Math
 - [ ] Variable `<var>`
@@ -47,10 +46,13 @@
 - [ ] Emphasized `<em>`
 - [ ] Strongly Emphasized `<strong>`
 
-## Sub/Superscript
+## Sub/Super
 - [ ] Normal
 - [ ] Superscript
 - [ ] Subscript
+
+## Semantics
+- [ ] Publication Title (Citation) `<cite>`
 
 ## Editing
 - [ ] Normal
