@@ -1,14 +1,14 @@
 # Insert...
 ## Headings
-- [ ] Heading `<h2>`
-- [ ] Subheading `<h3>`
-- [ ] Sub-Subheading `<h4>`
-- [ ] Paragraph Heading `<h5>`
-- [ ] Subparagraph Heading `<h6>`
-- [ ] Chapter Heading `<h1>`
+- [x] Heading `<h2>`
+- [x] Subheading `<h3>`
+- [x] Sub-Subheading `<h4>`
+- [x] Paragraph Heading `<h5>`
+- [x] Subparagraph Heading `<h6>`
+- [x] Chapter Heading `<h1>`
 
 ## Paragraphs
-- [ ] Paragraph `<p>`
+- [x] Paragraph `<p>`
 - [ ] Quote `<blockquote>`
 - [ ] Preformatted Text `<pre>`
 - [ ] Small Print `<p><small>`
